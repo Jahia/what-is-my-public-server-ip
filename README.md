@@ -2,6 +2,11 @@
 
 The purpose of this module is to allow the retrieval of the public IP used by a Jahia server to access Internet.
 
+# Requirements
+
+- Jahia 8.2.3.11 or later
+- app-shell 4.1 or later
+
 # Installation
 
 - In Jahia, go to "Administration --> Server settings --> System components --> Modules"
