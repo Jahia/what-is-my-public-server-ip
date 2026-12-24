@@ -2,7 +2,7 @@ import React from 'react';
 import {useQuery} from '@apollo/client';
 import {useTranslation} from 'react-i18next';
 import {Loader, Typography} from '@jahia/moonstone';
-import styles from './WhatIsMyPublicServerIp.scss';
+import styles from './WhatIsMyPublicServerIp.module.scss';
 import {GET_WHAT_IS_MY_PUBLIC_SERVER_IP} from './WhatIsMyPublicServerIp.gql';
 
 export function WhatIsMyPublicServerIp() {
