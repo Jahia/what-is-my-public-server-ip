@@ -10,11 +10,16 @@
   border: 0;
 }
 
-.container {
-  font-family: 'Nunito Sans', sans-serif;
-  color: var(--color-dark, #131c21);
-  max-width: 560px;
-  padding: var(--spacing-large, 24px);
+/* The wrapper of LayoutContent wraps its flex column, so the content takes the width of the page. */
+.wip_layout {
+  flex-wrap: nowrap;
+  width: 100%;
+}
+
+/* The white card that holds the content of the page, on the grey background of the administration. */
+.wip_card {
+  box-sizing: border-box;
+  width: 100%;
 }
 
 .wip_errorBanner {
@@ -27,31 +32,9 @@
   margin-bottom: var(--spacing-medium, 16px);
 }
 
-.card {
-  background: var(--color-white, #fff);
-  border-radius: var(--radius, 4px);
-  border: 1px solid #767676; /* was #dadada — 1.47:1 fails SC 1.4.11; #767676 = 4.54:1 on white */
-  overflow: hidden;
-}
-
-.cardHeader {
-  /* #0077cc on white = 4.51:1 — replaces #00a0e3 which was 2.93:1 */
-  background: linear-gradient(135deg, var(--color-accent, #0077cc) 0%, var(--color-accent_dark_contrast, #004781) 100%);
-  padding: var(--spacing-medium, 16px) var(--spacing-large, 24px);
-}
-
-.cardBody {
-  padding: var(--spacing-big, 40px) var(--spacing-large, 24px);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: var(--spacing-small, 8px);
-}
-
 .ipDefinition {
   margin: 0;
   padding: 0;
-  text-align: center;
 }
 
 .ipLabel {
